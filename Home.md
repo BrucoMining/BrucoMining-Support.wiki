@@ -6,5 +6,3 @@ But we think that all of them have one thing in common: need of monitoring.
 Why it has to be replicated for each of them?
 
 BrucoMining is a place where different kinds of open source miners/helpers can take advantage on a solid monitoring platform, with notifications, mobile apps and analytics.
-
-## Supported mining software
