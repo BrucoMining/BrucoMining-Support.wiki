@@ -15,4 +15,4 @@ Config parameters for RainbowMiner:
 * WorkerName: must be the same you specified on BrucoMining settings page
 * EnableMinerStatus: set to 1 to enable central monitoring
 * MinerStatusKey: go to BrucoMining profile and set your personal RainbowMiner key
-* MinerStatusUrl: set to `https://api.brucomining.com/v1.0/workers/reportRBM`
+* MinerStatusUrl: set to `brucomining.com`
