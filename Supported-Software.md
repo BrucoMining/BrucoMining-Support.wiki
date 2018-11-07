@@ -9,7 +9,7 @@ Config parameters for MultiPoolMiner:
 
 ## RainbowMiner
 Website: [http://multipoolminer.io](http://multipoolminer.io)  
-GitHub: [https://github.com/MultiPoolMiner/MultiPoolMiner](https://github.com/MultiPoolMiner/MultiPoolMiner)
+GitHub: [https://github.com/RainbowMiner/RainbowMiner](https://github.com/RainbowMiner/RainbowMiner)
 
 Config parameters for RainbowMiner:
 * WorkerName: must be the same you specified on BrucoMining settings page
