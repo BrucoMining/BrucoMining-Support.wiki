@@ -9,3 +9,5 @@ BrucoMining is a place where different kinds of open source miners/helpers can t
 
 Website: [www.brucomining.com](www.brucomining.com)  
 BitcoinTalk: [https://bitcointalk.org/index.php?topic=5050153.0](https://bitcointalk.org/index.php?topic=5050153.0)
+Twitter: [https://twitter.com/BrucoMining](https://twitter.com/BrucoMining)
+Facebook: [https://www.facebook.com/BrucoMining](https://www.facebook.com/BrucoMining)
