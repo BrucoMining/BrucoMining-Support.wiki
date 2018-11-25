@@ -16,3 +16,13 @@ Config parameters for RainbowMiner:
 * EnableMinerStatus: set to 1 to enable central monitoring
 * MinerStatusKey: go to BrucoMining profile and set your personal RainbowMiner key
 * MinerStatusUrl: set to `brucomining.com`
+
+## NemosMiner
+Website: [https://nemosminer.com](https://nemosminer.com)  
+GitHub: [https://github.com/nemosminer/NemosMiner](https://github.com/nemosminer/NemosMiner)
+
+Config parameters for NemosMiner:
+* Config - Worker Name: must be the same you specified on BrucoMining settings page
+* Monitoring - Server: set to `https://api.brucomining.com/v1.0/`
+* Monitoring - User ID: go to BrucoMining profile and set your personal NemosMiner key
+* Monitoring - Report to server: set to true to enable server reporting
