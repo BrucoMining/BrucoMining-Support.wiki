@@ -26,3 +26,12 @@ Config parameters for NemosMiner:
 * Monitoring - Server: set to `https://api.brucomining.com/v1.0/`
 * Monitoring - User ID: go to BrucoMining profile and set your personal NemosMiner key
 * Monitoring - Report to server: set to true to enable server reporting
+
+## NPlusMiner
+GitHub: [https://github.com/MrPlusGH/NPlusMiner](https://github.com/MrPlusGH/NPlusMiner)
+
+Config parameters for NPlusMiner:
+* Config - Worker Name: must be the same you specified on BrucoMining settings page
+* Monitoring - Server: set to `https://api.brucomining.com/v1.0/`
+* Monitoring - User ID: go to BrucoMining profile and set your personal NPlusMiner key
+* Monitoring - Report to server: set to true to enable server reporting
